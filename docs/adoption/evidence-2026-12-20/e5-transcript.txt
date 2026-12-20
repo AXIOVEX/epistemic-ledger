@@ -1,0 +1,18 @@
+RUN_ID el-vexa-e5-2026-12-20-01
+verify_store BEFORE: ok=True events=42
+validate_ledger BEFORE: ok=True claims=34
+events.jsonl BEFORE: 28686 bytes sha256=2e422645cbb5f4c48b2dee376da6778bf67cd3c88400ad4b00c30d8aeeaa03c5
+assert_claim -> C6794e2d59dee4d989540fd1627f65775
+claim score BEFORE amend: 0.9
+events.jsonl AFTER APPEND: 29824 bytes sha256=21223e03a115238a1b45c4572f9563697e4abd38a83485555d78a7e80d7486d8
+exact-prefix append: True
+verify_store AFTER APPEND: ok=True events=43
+supersede -> Ca5bdb1d730f6408697f9d222f972470e
+claim score AFTER amend: 0.9
+score unchanged across amend: True
+events.jsonl AFTER AMEND: 31580 bytes sha256=9db8ede4232a144c1400b3de0f0907dd1b6c89e0e4783fbcb03b163b9b4bec49
+exact-prefix amend: True
+verify_store AFTER: ok=True events=45
+validate_ledger AFTER: ok=True claims=36
+verdict unchanged: True -> True
+PAYLOAD_EXIT 0

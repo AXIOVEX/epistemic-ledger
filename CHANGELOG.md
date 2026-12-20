@@ -6,6 +6,12 @@ this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+- VEXA adoption: the repository's engineering records adopt the
+  VEXA applied-engineering profile (AXIOVEX/vexa pinned at
+  e8baa540125a43d5933d696be260226b4f042bf6, PCS referenced, never
+  copied). Adoption manifest and record with the conformance
+  evidence are in docs/adoption/; the adoption claim is recorded
+  in the program ledger.
 - CI reliability: a new auto-retry workflow re-runs a CI run's
   jobs automatically when the run is red only because jobs were
   cancelled before executing (GitHub's macOS runner pool

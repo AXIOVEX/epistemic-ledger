@@ -1,0 +1,10 @@
+=== LANE 1 (targeted: pattern surface + program ledger gate) ===
+........................                                                 [100%]
+LANE1_PYTEST_EXIT 0
+{
+  "ok": true,
+  "problems": []
+}
+PATTERN_CHECK_EXIT 0
+PATTERN_VALIDATE_EXIT 0
+LANE1_PYTEST_JUNIT tests=24 failures=0 errors=0 skipped=0 exit=0
