@@ -1,0 +1,12 @@
+=== LANE 2 (full unit suite + lint + format + types + docs build) ===
+LANE2_PYTEST_EXIT 1
+LANE2_JUNIT {'tests': '406', 'failures': '2', 'errors': '0', 'skipped': '8'}
+All checks passed!
+RUFF_EXIT 0
+FORMAT_EXIT 0
+54 files already formatted
+MYPY_EXIT 0
+Success: no issues found in 18 source files
+LANE2_PYTEST_EXIT 0
+LANE2_JUNIT {'tests': '406', 'failures': '0', 'errors': '0', 'skipped': '8'}
+Lane 2 rerun in a fresh venv with the package installed (dist 0.16.0): 406 tests, 0 failures, 0 errors, 8 skipped (compiled-core importorskip, same as the CI Test configuration), exit 0. First local run in the older shared venv failed exactly two tests (version-fallback metadata and the killpoint subprocess trial) because that venv has no epistemic-ledger distribution installed and its pip cannot build one; both pass once the package is installed, as they do in CI.

@@ -1,0 +1,9 @@
+{
+  "failures": [],
+  "gaps": [],
+  "profile": "applied-engineering",
+  "program": "epistemic-ledger",
+  "state": "adopted",
+  "verdict": "PASS"
+}
+VERDICT PASS

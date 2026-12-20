@@ -373,11 +373,33 @@
       "statement": "The pattern module is project-agnostic and ships without breaking the 0.14.0 surface.",
       "status": "active",
       "superseded_by": null
+    },
+    {
+      "claim_id": "C6794e2d59dee4d989540fd1627f65775",
+      "confidence": 0.9,
+      "date": "2026-12-20T18:53:44.768495+00:00",
+      "does_not_establish": "Does not establish that VEXA adoption improves engineering outcomes, that the PCS engine is integrated (the applied-engineering profile does not require it), or that any release is approved.",
+      "falsifier": "The pinned VEXA adoption checker exits non-zero on this repo's adoption manifest, or a required evidence artifact named in the manifest is absent from this repo.",
+      "source": "Owner-commissioned VEXA Spec 017 fleet adoption rollout, 2026-12-20; VEXA repo AXIOVEX/vexa at e8baa540125a43d5933d696be260226b4f042bf6",
+      "statement": "Epistemic Ledger adopts the VEXA applied-engineering profile at VEXA pin e8baa540125a43d5933d696be260226b4f042bf6 (main, unreleased); PCS is referenced at AXIOVEX/axiovex-pcs cf20a8afb02a08b45cfc156f0b8794c42aeae36b and never copied.",
+      "status": "superseded",
+      "superseded_by": "Ca5bdb1d730f6408697f9d222f972470e"
+    },
+    {
+      "claim_id": "Ca5bdb1d730f6408697f9d222f972470e",
+      "confidence": 0.9,
+      "date": "2026-12-20T18:53:45.143319+00:00",
+      "does_not_establish": "Does not establish that VEXA adoption improves engineering outcomes, that the PCS engine is integrated (the applied-engineering profile does not require it), or that any release is approved.",
+      "falsifier": "The pinned VEXA adoption checker exits non-zero on this repo's adoption manifest, or a required evidence artifact named in the manifest is absent from this repo.",
+      "source": "Owner-commissioned VEXA Spec 017 fleet adoption rollout, 2026-12-20; VEXA repo AXIOVEX/vexa at e8baa540125a43d5933d696be260226b4f042bf6",
+      "statement": "Epistemic Ledger adopts the VEXA applied-engineering profile at VEXA pin e8baa540125a43d5933d696be260226b4f042bf6 (main, unreleased); PCS is referenced at AXIOVEX/axiovex-pcs cf20a8afb02a08b45cfc156f0b8794c42aeae36b and never copied. The adoption record and conformance evidence are filed in docs/adoption/ of this repository.",
+      "status": "active",
+      "superseded_by": null
     }
   ],
   "counts": {
-    "active": 32,
-    "superseded": 2
+    "active": 33,
+    "superseded": 3
   },
   "format": "epistemic-ledger-matrix/1"
 }

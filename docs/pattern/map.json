@@ -271,6 +271,20 @@
       "events": [
         "E62ed4ad2356a4090b1a1084afb0ced76"
       ]
+    },
+    {
+      "claim_id": "C6794e2d59dee4d989540fd1627f65775",
+      "events": [
+        "E587173bd432c40ce86493266218a24a4",
+        "E037aa40342f54245b6fe7002e8f7f189"
+      ]
+    },
+    {
+      "claim_id": "Ca5bdb1d730f6408697f9d222f972470e",
+      "events": [
+        "E6e61b556ad8c429a92596886c6aa2ac0",
+        "E037aa40342f54245b6fe7002e8f7f189"
+      ]
     }
   ],
   "format": "epistemic-ledger-map/1",
@@ -308,25 +322,27 @@
         "C6e053bd7ce6d492f90b8e0611120cfbe",
         "Cd1dc66d0d6e640a89f52fda7ecb8fe8e",
         "Ca0877ee6909a4be28d5f876bbaf09a22",
-        "Cd9c9ca1c752a4382ba248309999c31de"
+        "Cd9c9ca1c752a4382ba248309999c31de",
+        "Ca5bdb1d730f6408697f9d222f972470e"
       ],
       "status": "active"
     },
     {
       "claim_ids": [
         "C4f1336cae49b461dab91088d86fdef50",
-        "C5cbc52cbba63422bb53ac02765661d42"
+        "C5cbc52cbba63422bb53ac02765661d42",
+        "C6794e2d59dee4d989540fd1627f65775"
       ],
       "status": "superseded"
     }
   ],
   "headline": {
-    "claims": 34,
+    "claims": 36,
     "counts": {
-      "active": 32,
-      "superseded": 2
+      "active": 33,
+      "superseded": 3
     },
     "decisions": 5,
-    "events": 42
+    "events": 45
   }
 }
